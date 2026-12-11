@@ -20,12 +20,6 @@ The script contains legacy Windows paths and commands. Its behavior and compatib
 |---|---|
 | `boost.bat` | Original batch script, published as supplied; not security-reviewed or modernized. |
 
-## Before experimenting
-
-1. Do not execute the script on your main PC.
-2. If you are evaluating it, use a disposable virtual machine with a snapshot and no important data.
-3. Inspect every command and obtain/review any required helper script before use.
-4. Keep backups of anything important.
 
 ## Status
 
